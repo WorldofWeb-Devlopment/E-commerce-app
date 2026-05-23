@@ -1,25 +1,20 @@
-import logo from './logo.svg';
-import './App.css';
+import Nav from "./Navigation/Nav";
+import Products from "./Products/Products";
+import Recommended from "./Recommended/Recommended";
+import Category from "./Sidebar/Category/Category";
+import Colors from "./Sidebar/Colors/Colors";
+import Price from "./Sidebar/Price/Price";
+import Sidebar from "./Sidebar/Sidebar";
 
 function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+return (
+<>
+<Sidebar/>
+<Nav/>
+<Recommended/>
+<Products/>
+</>
+)
 }
 
 export default App;
